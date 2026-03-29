@@ -1,0 +1,66 @@
+name: daily-standup-beads
+version: 1.0.0
+description: Automate daily standup meetings with task tracking in Beads
+author: Simon
+license: MIT
+openclaw: ">=2026.2.26"
+tags:
+  - productivity
+  - standup
+  - meeting
+  - beads
+  - automation
+
+dependencies:
+  - name: beads-cli
+    version: ">=1.0.0"
+    optional: false
+
+commands:
+  - name: standup
+    description: Start daily standup meeting
+    usage: /standup [options]
+    options:
+      - name: skip-tasks
+        description: Skip task extraction
+        type: boolean
+      - name: private
+        description: Don't post to team channel
+        type: boolean
+      - name: workspace
+        description: Use specific Beads workspace
+        type: string
+
+  - name: standup summary
+    description: Show team standup summary
+    usage: /standup summary [options]
+    options:
+      - name: date
+        description: Show summary for specific date
+        type: string
+      - name: user
+        description: Show summary for specific user
+        type: string
+
+  - name: standup stats
+    description: Show personal standup statistics
+    usage: /standup stats
+
+  - name: standup configure
+    description: Configure standup settings
+    usage: /standup configure [options]
+    options:
+      - name: channel
+        description: Channel to post summaries
+        type: string
+      - name: time
+        description: Daily reminder time (HH:MM)
+        type: string
+      - name: workspace
+        description: Default Beads workspace
+        type: string
+
+metadata:
+  category: Productivity
+  security: local-only
+  external-calls: none

@@ -1,0 +1,120 @@
+{
+  "name": "daily-standup-beads",
+  "version": "1.0.0",
+  "description": "Automate daily standup meetings with task tracking in Beads. Three-question flow, task extraction, team summaries.",
+  "author": "Simon",
+  "license": "MIT",
+  "homepage": "https://github.com/simon/daily-standup-beads",
+  "repository": "https://github.com/simon/daily-standup-beads",
+  "openclaw": {
+    "min_version": "2026.2.26",
+    "max_version": null
+  },
+  "categories": [
+    "productivity",
+    "automation",
+    "standup",
+    "task-management"
+  ],
+  "tags": [
+    "standup",
+    "daily-standup",
+    "beads",
+    "task-management",
+    "productivity",
+    "team",
+    "meeting",
+    "automation",
+    "remote-team",
+    "async"
+  ],
+  "keywords": [
+    "standup",
+    "daily standup",
+    "scrum",
+    "agile",
+    "task tracking",
+    "beads",
+    "team collaboration",
+    "remote work",
+    "async work",
+    "productivity"
+  ],
+  "dependencies": [
+    {
+      "name": "beads-cli",
+      "version": ">=1.0.0",
+      "optional": false,
+      "description": "Beads CLI for task management"
+    }
+  ],
+  "security": {
+    "external_calls": false,
+    "credential_storage": false,
+    "network_access": false,
+    "file_access": true,
+    "sandboxed": false,
+    "verified": true
+  },
+  "platforms": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "install_methods": [
+    "clawhub",
+    "git"
+  ],
+  "commands": [
+    {
+      "name": "standup",
+      "description": "Start daily standup meeting",
+      "usage": "/standup [options]"
+    },
+    {
+      "name": "standup summary",
+      "description": "Show team standup summary",
+      "usage": "/standup summary [options]"
+    },
+    {
+      "name": "standup stats",
+      "description": "Show personal standup statistics",
+      "usage": "/standup stats"
+    },
+    {
+      "name": "standup configure",
+      "description": "Configure standup settings",
+      "usage": "/standup configure [options]"
+    }
+  ],
+  "features": [
+    "Interactive standup flow",
+    "Task extraction from natural language",
+    "Beads integration",
+    "Team summaries",
+    "Personal statistics",
+    "Blocker tracking",
+    "Configurable settings",
+    "Daily reminders"
+  ],
+  "pricing": {
+    "free": true,
+    "paid": false,
+    "open_source": true,
+    "license_type": "MIT"
+  },
+  "documentation": {
+    "main": "SKILL.md",
+    "readme": "README.md",
+    "install": "INSTALL.md",
+    "changelog": "CHANGELOG.md"
+  },
+  "support": {
+    "issues": "https://github.com/simon/daily-standup-beads/issues",
+    "discussions": "https://github.com/simon/daily-standup-beads/discussions",
+    "community": "https://community.mattermost.com"
+  },
+  "changelog": "CHANGELOG.md",
+  "screenshots": [],
+  "videos": []
+}
